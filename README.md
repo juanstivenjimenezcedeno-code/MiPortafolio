@@ -22,7 +22,8 @@
 
 ```text
 Portafolio/
-├──📂ejercicios 
+├──📂proyectos-img
+├──📂proyectos
 ├──📂img
 ├── index.html
 ├── css
@@ -38,9 +39,7 @@ Portafolio/
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| 🚧 Musica Local | Próximamente | HTML · CSS · JavaScript |
-| 🚧 PGea | Próximamente | HTML · CSS · JavaScript |
-| 🚧 Funtris | Próximamente | HTML · CSS · JavaScript · Python |
+| 🚧 GarzonTraveler | Próximamente | HTML · CSS · JavaScript |
 
 ## Objetivos
 
