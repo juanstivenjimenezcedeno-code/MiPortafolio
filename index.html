@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- FontAwesome CDN para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <!-- Archivo CSS Local -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Menu Header -->
+    <div class="container-header">
+        <header>
+            <div class="logo">
+                <a href="#">@Juancho</a>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" onclick="seleccionar()">Inicio</a></li>
+                    <li><a href="#sobremi" onclick="seleccionar()">Sobre Mi</a></li>
+                    <li><a href="#skills" onclick="seleccionar()">Skills</a></li>
+                    <li><a href="#curriculum" onclick="seleccionar()">Curriculum</a></li>
+                    <li><a href="#portfolio" onclick="seleccionar()">Portfolio</a></li>
+                    <li><a href="#contacto" onclick="seleccionar()">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarocultarMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+    </div>
+
+    <!-- Section Inicio -->
+    <section id="inicio" class="inicio">
+        <div class="inicio-container">
+            <!-- Columna Izquierda: Textos y Acciones -->
+            <div class="inicio-contenido">
+                <p class="subtitulo-dev">tecnologo en analisis y desarrollo de sotfware</p>
+                <h1>Hola soy  <br><span class="nombre-neon">Juan Jimenez</span></h1>
+                <p class="descripcion-dev">
+                Desarrollador Frontend Jr. 
+                Diseño y construyo interfaces web modernas, funcionales y atractivas, 
+                transformando ideas en experiencias digitales limpias y eficientes 
+                con HTML, CSS y JavaScript.
+                </p>
+
+                <!-- Contenedor de Botón + Redes alineados en fila -->
+                <div class="acciones-inicio">
+                    <a href="cv-juan-jimenez.pdf" target="_blank" rel="noopener noreferrer" class="btn-cv-neon">
+                        DOWNLOAD CV <i class="fa-solid fa-download"></i>
+                    </a>
+                    <div class="redes-neon">
+                        <a href="https://github.com/juanstivenjimenezcedeno-code" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Foto de Perfil con silueta o fondo integrado -->
+            <div class="inicio-imagen">
+                <div class="wrapper-foto">
+                    <img src="img/foto1.png" alt="Juan Stiven Jimenez">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Sobre Mi -->
+    <section id="sobremi" class="sobremi">
+
+        <div class="container-section">
+            <h2>Sobre Mí</h2>
+            <p><span>Hola, soy juan.</span> Técnico en Sistemas y actualmente curso el Tecnólogo en Análisis y
+                Desarrollo de Software en el SENA, con interés en la programación y el desarrollo de soluciones
+                tecnológicas. Me apasiona aprender nuevas tecnologías y fortalecer mis habilidades para crear
+                aplicaciones eficientes e innovadoras.</p>
+
+            <div class="fila">
+                <!-- Datos Personales -->
+                <div class="col">
+                    <h3>Datos Personales</h3>
+                    <ul>
+                        <li><strong>Cumpleaños</strong> 02-10-2007</li>
+                        <li><strong>Teléfono</strong> +57 3125873602</li>
+                        <li><strong>Email</strong> juanstivenjimenezcedeno@gmail.com</li>
+                        <li><strong>Website</strong> github.com/juanstivenjimenezcedeno-code</li>
+                        <li><strong>Dirección</strong> Garzón, Huila, Colombia</li>
+                        <li><strong>Cargo</strong> <span>Aprendiz Sena</span></li>
+                    </ul>
+                </div>
+
+                <!-- Intereses -->
+                <div class="col">
+                    <h3>Intereses</h3>
+                    <div class="container-intereses">
+                        <div class="interes">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <span>Juegos</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-headphones"></i>
+                            <span>Música</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-film"></i>
+                            <span>Películas</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-book"></i>
+                            <span>Libros</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-camera"></i>
+                            <span>Fotografía</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-laptop"></i>
+                            <span>Tecnología</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-bicycle"></i>
+                            <span>Deporte</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-plane"></i>
+                            <span>Viajar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+<!-- Sección Skills -->
+<section id="skills" class="skills">
+    <div class="contenido-seccion">
+        <h2>Skills</h2>
+        <div class="fila">
+            <!-- Columna Izquierda: Technical Skills -->
+            <div class="col">
+                <h3>Technical Skills</h3>
+                
+                <div class="skill">
+                    <span>Html & Css</span>
+                    <div class="barra-skill">
+                        <div class="progreso" style="width: 95%;">
+                            <span>95%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Javascript</span>
+                    <div class="barra-skill">
+                        <div class="progreso" style="width: 80%;">
+                            <span>80%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Git & GitHub</span>
+                    <div class="barra-skill">
+                        <div class="progreso" style="width: 85%;">
+                            <span>85%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Diseño Web</span>
+                    <div class="barra-skill">
+                        <div class="progreso" style="width: 90%;">
+                            <span>90%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Professional Skills -->
+            <div class="col">
+                <h3>Professional Skills</h3>
+
+                <div class="skill">
+                    <span>Comunicación</span>
+                    <div class="barra-skill">
+                        <div class="progreso" style="width: 85%;">
+                            <span>85%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Trabajo en Equipo</span>
+                    <div class="barra-skill">
+                        <div class="progreso" style="width: 95%;">
+                            <span>95%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Creatividad</span>
+                    <div class="barra-skill">
+                        <div class="progreso" style="width: 80%;">
+                            <span>80%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Dedicación</span>
+                    <div class="barra-skill">
+                        <div class="progreso" style="width: 90%;">
+                            <span>90%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Sección Curriculum -->
+<section id="curriculum" class="curriculum">
+    <div class="container-section">
+        <h2>Curriculum</h2>
+        <div class="fila">
+            
+            <!-- Columna Izquierda: Educación y Experiencias Creativas -->
+            <div class="col izquierda">
+                <h3>Educación</h3>
+                <div class="item izg">
+                    <h4>Bachiller Técnico</h4>
+                    <span class="casa">Institución Educativa Simón Bolívar</span>
+                    <span class="fecha">2023</span>
+                </div>
+                <div class="item izg">
+                    <h4>Técnico en Mantenimiento de Computadores</h4>
+                    <span class="casa">ProEduc</span>
+                    <span class="fecha">2022</span>
+                </div>
+                <div class="item izg">
+                    <h4>Gestión de Relaciones con el Cliente (CRM)</h4>
+                    <span class="casa">SENA</span>
+                    <span class="fecha">2025</span>
+                </div>
+                <div class="item izg">
+                    <h4>Tecnólogo en Análisis y Desarrollo de Software</h4>
+                    <span class="casa">SENA</span>
+                    <span class="fecha">2024 - 2027</span>
+                </div>
+
+                <h3 style="margin-top: 40px;">Experiencia Complementaria</h3>
+                <div class="item izg">
+                    <h4>Edición de Audio (Básico)</h4>
+                    <span class="casa">Simon Bolivar</span>
+                    <span class="fecha">2024</span>
+                    <p>Durante un año, trabajé en edición y mezcla de sonido básica, encargándome de limpiar pistas, ajustar niveles y sincronizar audios para lograr un sonido limpio, claro y equilibrado.</p>
+                </div>
+                <div class="item izg">
+                    <h4>Edición de Video (Básico)</h4>
+                    <span class="casa">Simon Bolivar</span>
+                    <span class="fecha">2024</span>
+                    <p>Durante un año, me enfoqué en la edición básica de video, grabando sesiones de alumnos, recortando secuencias, organizando material y sincronizando audio y video para un resultado profesional.</p>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Experiencia Laboral -->
+            <div class="col derecha">
+                <h3>Experiencia Laboral</h3>
+                <div class="item der">
+                    <h4>Digitalización de Información</h4>
+                    <span class="casa">Huliltec</span>
+                    <span class="fecha">2023</span>
+                    <p>Gestión y centralización de datos empresariales, migración de información física a digital y configuración de herramientas ofimáticas para optimizar la productividad.</p>
+                </div>
+                <div class="item der">
+                    <h4>Apoyo en Diseño de Planos Básicos</h4>
+                    <span class="casa">American Global Aires S.A.S</span>
+                    <span class="fecha">2025 - 2026</span>
+                    <p>Colaboración técnica en el modelado y detalle de planos para sistemas de distribución de aire acondicionado en infraestructura hospitalaria.</p>
+                </div>
+                <div class="item der">
+                    <h4>Desarrollo Web & Mobile (Líder)</h4>
+                    <span class="casa">GarzonTraveler</span>
+                    <span class="fecha">2025 - 2027</span>
+                    <p>Dirección del ecosistema digital multiplataforma enfocado en la reactivación y promoción del turismo, hotelería y sector gastronómico local.</p>
+                </div>
+                <div class="item der">
+                    <h4>Transmisión de Votos</h4>
+                    <span class="casa">Integración Logística Electoral</span>
+                    <span class="fecha">2026</span>
+                    <p>Apoyo logístico y tecnológico en elecciones de congreso y presidencia, asistiendo en el registro de votos y comunicación con las centrales de transmisión.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!--Section Portfolio-->
+    <section id="portfolio" class="portfolio">
+        <div class="container-section">
+            <h2>Portafolio</h2>
+            <div class="galeria">
+                <div class="proyecto">
+                    <a href="Proyectos/02-dom-boton/index.html" target="_blank">
+                        <img src="proyectos-img/02.png" alt="">
+                        <div class="overlay">
+                            <h3>Boton</h3>
+                            <p>Boton que cambia de color el fondo</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="Proyectos/03-dom-contador/index.html" target="_blank">
+                        <img src="proyectos-img/03.png" alt="">
+                        <div class="overlay">
+                            <h3>Contador</h3>
+                            <p>Contador de puntos</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="Proyectos/04-dom-carro/Index.html" target="_blank">
+                        <img src="proyectos-img/04.png" alt="">
+                        <div class="overlay">
+                            <h3>Carro</h3>
+                            <p>Manejo del DOM</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="Proyectos/05-dom-cursor_animado/" target="_blank">
+                        <img src="proyectos-img/05.png" alt="">
+                        <div class="overlay">
+                            <h3>Cursor Animado</h3>
+                            <p>El cursor es una bolita que cambia de color</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="Proyectos/06-dom-cronometro/index.html" target="_blank">
+                        <img src="proyectos-img/06.png" alt="">
+                        <div class="overlay">
+                            <h3>Cronometro</h3>
+                            <p>Un cronometro simple</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="Proyectos/07-dom-carrusel/index.html" target="_blank">
+                        <img src="proyectos-img/07.png" alt="">
+                        <div class="overlay">
+                            <h3>Carrusel</h3>
+                            <p>Un carrusel de fotos</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/08-dom-carrusel_3D/index.html" target="_blank">
+                        <img src="proyectos-img/08.png" alt="">
+                        <div class="overlay">
+                            <h3>Carrusel 3D</h3>
+                            <p>Un carrusel de fotos en 3D</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/09-dom-mensaje/index.html" target="_blank">
+                        <img src="proyectos-img/09.png" alt="">
+                        <div class="overlay">
+                            <h3>Mensaje</h3>
+                            <p>Una pagina que guarda el mensaje que hallas colocado previamente</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/10-dom-bateria/index.html" target="_blank">
+                        <img src="proyectos-img/10.png" alt="">
+                        <div class="overlay">
+                            <h3>Bateria</h3>
+                            <p>Un conjunto de varios instrumentos que se pueden tocar</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/11-dom-calculadora/index.html" target="_blank">
+                        <img src="proyectos-img/11.png" alt="">
+                        <div class="overlay">
+                            <h3>Calculadora</h3>
+                            <p>Una calculadora totalmente funcional</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/12-dom-lista_de_tareas/index.html" target="_blank">
+                        <img src="proyectos-img/12.png" alt="">
+                        <div class="overlay">
+                            <h3>Lista de Tareas</h3>
+                            <p>Una pagina donde se pueden hacer listas de tus pendientes</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/13-dom-pasapalabras/index.html" target="_blank">
+                        <img src="proyectos-img/13.png" alt="">
+                        <div class="overlay">
+                            <h3>Pasapalabras</h3>
+                            <p>Juego de responder preguntas tecnologicas</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/14-dom-calculadora_de_propinas/index.html" target="_blank">
+                        <img src="proyectos-img/14.png" alt="">
+                        <div class="overlay">
+                            <h3>Calculadora de Propinas</h3>
+                            <p>Una calculadora de propinas dependiendo el valor de tus compras</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/15-dom-cambiador_de_ambientes/index.html" target="_blank">
+                        <img src="proyectos-img/15.png" alt="">
+                        <div class="overlay">
+                            <h3>Cambiador de Ambientes</h3>
+                            <p>Un simulador del cambio de ambiente de las paginas</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/Consumo-API-Paises/index.html" target="_blank">
+                        <img src="proyectos-img/Api-paises.png" alt="">
+                        <div class="overlay">
+                            <h3>Paises</h3>
+                            <p>Pagina que muestra datos sobre el pais que busques</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <a href="/Proyectos/Consumo-API-Peliculas/index.html" target="_blank">
+                        <img src="proyectos-img/Api-peliculas.png" alt="">
+                        <div class="overlay">
+                            <h3>Peliculas</h3>
+                            <p>Pagina que muestra posibles peliculas para ver</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container-section">
+            <h2>Contacto</h2>
+            <div class="fila">
+                <!-- Formulario -->
+                <div class="col">
+                    <input type="text" placeholder="Tu Nombre" required>
+                    <!-- Se cambia type="email" por type="tel" para número telefónico -->
+                    <input type="tel" placeholder="Número Telefónico">
+                    <input type="email" placeholder="Dirección de Correo" required>
+                    <input type="text" placeholder="Tema">
+                    <textarea name="mensaje" cols="30" rows="10" placeholder="Tu Mensaje" required></textarea>
+                    <button>
+                        Enviar Intención <i class="fa-solid fa-paper-plane"></i>
+                        <span class="overlay"></span>
+                    </button>
+                </div>
+                <!-- Mapa e Info -->
+                <div class="col">
+                    <img src="img/ubicacion.png" alt="Ubicación">
+                    <div class="info">
+                        <ul>
+                            <li><i class="fa-solid fa-location-dot"></i> Garzón, Huila, Colombia</li>
+                            <li><i class="fa-solid fa-mobile-screen"></i> Llámame: +57 3125873602</li>
+                            <li><i class="fa-solid fa-envelope"></i> E-mail: juanchimenez12@hotmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#inicio" class="arriba">
+            <i class="fa-solid fa-angles-up"></i>
+        </a>
+        <div class="redes">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+
+    <!-- Archivo JS Local -->
+    <script src="script.js"></script>
+</body>
+
+</html>
